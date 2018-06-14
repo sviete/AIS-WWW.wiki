@@ -1,2 +1,4 @@
 AIS dom wiki!
-Te strony wyświetlane są jako pomoc w systemie AIS dom
+Te strony tworzą pomoc w systemie AIS dom
+
+![image](AIS-WWW/images/image.png)
