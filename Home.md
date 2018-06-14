@@ -1,1 +1,2 @@
-Welcome to the AIS-WWW wiki!
+AIS dom wiki!
+Te strony wyświetlane są jako pomoc w systemie AIS dom
