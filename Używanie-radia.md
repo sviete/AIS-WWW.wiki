@@ -1,0 +1,2 @@
+Radio najprościej można włączyć za pomocą komendy głosowej, wystarczy powiedzieć: włącz radio "nazwa radia".
+Można też nawigować pilotem do "Audio" -> "Radia internetowe" i przeglądać dostępne stacje radiowe pogrupowane po typie (takim jak muzyczne, informacyjne, klasyczne itd.)
