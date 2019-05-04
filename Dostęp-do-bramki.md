@@ -1,4 +1,4 @@
-## 1. Dostęp w do urządzenia w lokalnej sieci: 
+## 1. Dostęp w do urządzenia w lokalnej sieci możliwy jest na kilka sposobów: 
 
 ### Pierwszy to dostęp do aplikacji za pomocą przeglądarki WWW.
 Na urządzeniu działa aplikacja, która umożliwia kontrolowanie i używanie systemu z dowolnego urządzenia, które posiada przeglądarkę internetową. Bramka rozgłasza swoje usługi w sieci lokalnej za pomocą mechanizmu Multicast DNS (Zeroconf/Avahi/Bonjour). 
