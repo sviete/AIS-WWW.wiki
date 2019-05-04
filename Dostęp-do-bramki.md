@@ -1,5 +1,3 @@
-# Dostę do urządzenia możliwy jest na kilka sposobów
-
 ## 1. Dostęp w do urządzenia w lokalnej sieci: 
 
 ### Pierwszy to dostęp do aplikacji za pomocą przeglądarki WWW.
