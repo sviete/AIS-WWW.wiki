@@ -6,22 +6,22 @@
 Na urządzeniu działa aplikacja, która umożliwia kontrolowanie i używanie systemu z dowolnego urządzenia, które posiada przeglądarkę internetową. Bramka rozgłasza swoje usługi w sieci lokalnej za pomocą mechanizmu Multicast DNS (Zeroconf/Avahi/Bonjour). 
 
 W przypadku systemów firmy Apple, Multicast DNS jest wspierany “fabrycznie” przez usługę Bonjour, w przypadku Linuxa, obsługę zapewnia Avahi które jest automatycznie zainstalowane we wszystkich popularnych dystrybucjach. Aby otrzymać tę samą funkcjonalność w Windows, musimy zainstalować Bonjour dla Windows ze strony apple.com
-Żeby uruchomić aplikację, przejdź w przeglądarce na adres: http://[[sensor.internal_ip_address.state]]:8180 
- 
-Jeśli Twoja przeglądarka posiada funkcję wejścia głosowego to możesz też wydawać polecenia do systemu głosowo za pomocą przeglądarki. Do tego konieczne jest szyfrowanie, adres: https://[[sensor.internal_ip_address.state]]:8123
+
+Żeby uruchomić aplikację, przejdź w przeglądarce na adres jej adres, link http poniżej.
+
+Jeśli Twoja przeglądarka posiada funkcję wejścia głosowego to możesz też wydawać polecenia do systemu głosowo za pomocą przeglądarki. Do tego konieczne jest szyfrowanie, adres linku https poniżej.
 
 
 ### Dostęp do plików na urządzeniu za pomocą serwera FTP
 
-Na urządzeniu działa serwer ftp, umożliwiający np. przesyłanie do systemu plików audio. Serwer dostępny jest na porcie 1024. Adres serwera to: ftp://[[sensor.internal_ip_address.state]]:1024
+Na urządzeniu działa serwer ftp, umożliwiający np. przesyłanie do systemu plików audio. Serwer dostępny jest na porcie 1024. Adres serwera ftp dostępny jest poniżej.
 
 
 ### Możliwy jest też dostęp do konsoli systemu
 
 Na urządzeniu działa też serwer ssh, na porcie 8022. 
 Dostep do konsoli możliwy jest bezpośrednio z aplikacji. 
-Można też połączyć się z konsolą systemu z dowolnego klienta SSH, w tym celu należy pobrać autoryzowany klucz [klucz ssh](../local/id_rsa_ais)
-a następnie w konsoli wpisać: ssh ais-dom.local -p 8022 -i <ścieżka do pobranego klucza> 
+Można też połączyć się z konsolą systemu z dowolnego klienta SSH, w tym celu należy pobrać autoryzowany klucz (link do klucza dostępny jest poniżej) a następnie w konsoli wpisać: ssh ais-dom.local -p 8022 -i <ścieżka do pobranego klucza> 
 
 ## 2. Dostęp do urządzenia z Internetu
 
@@ -31,6 +31,6 @@ Każde urządzenie posiada swój unikalny identyfikator, jest on losowo generowa
 
 ### Uwaga! Gdy włączasz dostęp z Internetu do swojej bramki to w celu zachowania większego bezpieczeństwa, automatycznie blokujemy możliwość łatwego logowania do aplikacji działającej na urządzeniu. Dodatkowo zalecamy włączenie modułu uwierzytelniania wieloskładnikowego.
 
-**Gdy włączysz dostęp z Internetu** to aplikacja będzie osiągalna pod unikalnym adresem https://[[sensor.ais_secure_android_id_dom.state]].paczka.pro
+**Gdy włączysz dostęp z Internetu** to aplikacja będzie osiągalna pod unikalnym adresem dostępnym poniżej.
 
 **Jeżeli przed restartem urządzenia dostęp z Internetu był włączony to po restarcie automatycznie go odnawiamy.** 
