@@ -1,4 +1,6 @@
-## Dostęp w do urządzenia w lokalnej sieci możliwy jest na kilka sposobów: 
+# Dostę do urządzenia możliwy jest na kilka sposobów
+
+## 1. Dostęp w do urządzenia w lokalnej sieci: 
 
 ### Pierwszy to dostęp do aplikacji za pomocą przeglądarki WWW.
 Na urządzeniu działa aplikacja, która umożliwia kontrolowanie i używanie systemu z dowolnego urządzenia, które posiada przeglądarkę internetową. Bramka rozgłasza swoje usługi w sieci lokalnej za pomocą mechanizmu Multicast DNS (Zeroconf/Avahi/Bonjour). 
@@ -21,5 +23,14 @@ Dostep do konsoli możliwy jest bezpośrednio z aplikacji.
 Można też połączyć się z konsolą systemu z dowolnego klienta SSH, w tym celu należy pobrać autoryzowany klucz dostępny w aplikacji webowej a następnie w konsoli wpisać: ssh ais-dom.local -p 8022 -i <ścieżka do klucza> 
 
 
+## 2. Dostęp do urządzenia z Internetu
 
- 
+Możesz skonfigurować dostęp do Twojej lokalnej bramki przez Internet. Dzięki temu będziesz mógł sterować automatyką w swoim domu (także głosowo) nie tylko w swojej lokalnej sieci, ale też z dowolnego miejsca z dostępem do Internetu.
+
+Każde urządzenie posiada swój unikalny identyfikator, jest on losowo generowany przy pierwszym uruchomieniu i pozostaje stały przez cały okres użytkowania urządzenia. Gdy włączysz dostęp z Internetu, otwieramy połączenie TCP pomiędzy Twoim urządzeniem a naszym serwerem i tworzymy na serwerze unikalny (na bazie identyfikatora urządzenia), publicznie dostępny adres URL. Adres ten pełni funkcję proxy - wszystkie wywołania do naszego serwera adresowane identyfikatorem bramki przekazujemy do lokalnie działającego serwera na Twoim urządzeniu.
+
+### Uwaga! Gdy włączasz dostęp z Internetu do swojej bramki to w celu zachowania większego bezpieczeństwa, automatycznie blokujemy możliwość łatwego logowania do aplikacji działającej na urządzeniu. Dodatkowo zalecamy włączenie modułu uwierzytelniania wieloskładnikowego.
+
+Po włączeniu dostępu z Internetu Twoja bramka będzie dostępna w Internecie pod unikalnym adresem: http://identyfikator-twojej-bramki.paczka.pro
+
+**Jeżeli przed restartem urządzenia dostęp z Internetu był włączony to po restarcie automatycznie go odnawiamy.** 
