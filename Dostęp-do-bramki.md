@@ -20,8 +20,8 @@ Na urządzeniu działa serwer ftp, umożliwiający np. przesyłanie do systemu p
 
 Na urządzeniu działa też serwer ssh, na porcie 8022. 
 Dostep do konsoli możliwy jest bezpośrednio z aplikacji. 
-Można też połączyć się z konsolą systemu z dowolnego klienta SSH, w tym celu należy pobrać autoryzowany klucz [klucz ssh](http://[[sensor.internal_ip_address.state]]:8180/local/id_rsa_ais)
-a następnie w konsoli wpisać: ssh ais-dom.local -p 8022 -i <ścieżka do klucza> 
+Można też połączyć się z konsolą systemu z dowolnego klienta SSH, w tym celu należy pobrać autoryzowany klucz [klucz ssh](/local/id_rsa_ais)
+a następnie w konsoli wpisać: ssh ais-dom.local -p 8022 -i <ścieżka do pobranego klucza> 
 
 ## 2. Dostęp do urządzenia z Internetu
 
