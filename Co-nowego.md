@@ -1,0 +1,167 @@
+**Wersja systemu 0.91.4 z dnia 18 marca 2019 roku**, w tej wersji dodano:
+- infromacje z Wikipedii, komenda "Wikipedia  + fraza do wyszukania", np.: "Wikipedia Wielkanoc"
+- wideo z kamer dostępne w aplikacji
+- kreator do łatwego dodawania urządzeń
+- najnowszy Home Assistant
+
+**Wersja systemu 0.90.5 z dnia 30 marca 2019 roku**, w tej wersji dodano:
+- integrację z dyskami zdalnymi Mega (50GB za darmo) i Google Drive (15GB za darmo)
+- nowa karta odtwarzacza audio
+- wyświetlanie kolejki utworów ze Spotify
+- najnowszy Home Assistant
+
+**Wersja systemu 0.89.4 z dnia 12 marca 2019 roku**, w tej wersji dodano:
+- Spotify - legalny dostęp do ogromnej kolekcji audio za darmo
+- najnowszy Home Assistant
+
+**Wersja systemu 0.87.3 z dnia 22 lutego 2019 roku**, w tej wersji dodano:
+- szyfrowanie komunikacji podczas dostępu do urządzenia z Internetu
+- automatycznie wyłączamy możliwość łatwego logowania do aplikacji gdy dostęp z Internetu jest włączony
+- dostęp z aplikacji (działającej w dowolnej przeglądarce) do konsoli systemowej 
+- najnowszy Home Assistant
+
+**Wersja systemu 0.86.7 z dnia 5 lutego 2019 roku**, w tej wersji dodano:
+- nowy interfejs użytkownika umożliwiający łatwą konfigurację aplikacji z przeglądarki
+- konfiguracja treści i usług - Portal integratora
+- możliwość włączenia dostępu do bramki z Internetu
+- najnowszy Home Assistant
+
+**Wersja systemu 0.85.1 z dnia 21 stycznia 2019 roku**, w tej wersji:
+- dodano sterowanie ogrzewaniem
+- dodano wpisywanie tekstu pilotem (wirtualna klawiatura)
+- najnowszy Home Assistant i youtube-dl
+
+Wersja systemu 0.84.8 z dnia 11 stycznia 2019 roku, w tej wersji:
+- ulepszono sterowanie i nawigowanie pilotem.
+
+Wersja systemu 0.84.6 z dnia 31 grudnia 2018 roku, w tej wersji dodano:
+- poprawiony komponent "Pogoda"
+- nowa wersja oprogramowania dla urządzeń automatyki domowej
+- najnowszy Home Assistant
+
+Wersja systemu 0.83.7 z dnia 10 grudnia 2018 roku, w tej wersji dodano:
+- komendę graj
+- najnowszy Home Assistant - integracja z Fibaro hub
+
+Wersja systemu 0.82.3 z dnia 29 listopada 2018 roku, w tej wersji dodano:
+- uproszczone sterowanie pilotem
+- restart i wyłączenie bramki dostępne z aplikacji
+- sortowanie czujników
+- możliwość włączenia dostępu do bramki (HTTPS i SSH) z Internetu
+- najnowszy Home Assistant
+
+Wersja systemu 0.81.12 z dnia 8 listopada 2018 roku, w tej wersji dodano:
+- rozgłaszanie usług bramki w sieci (Zeroconf)
+- sterowanie gestami
+- najnowszy Home Assistant
+- najnowszy YouTube-dl
+
+
+Wersja systemu 0.80.4 z dnia 24 października 2018 roku, w tej wersji dodano:
+- dostęp do pozycji udostępnionych w Google Drive, folder "Udostepnione dla mnie"
+- udostępnienie aplikacji po HTTP na porcie 8180 (rozwiązanie problemów z certyfikatami w iOS)
+- poprawne wyświetlanie aplikacji na telewizorach 4K
+- najnowszy Home Assistant
+
+
+Wersja systemu 0.79.5 z dnia 10 października 2018 roku, w tej wersji dodano:
+- sterowanie oświetleniem z pilota radiowego
+- poprawiono zakładki do audio na dyskach
+- dodano automatyczne przechodzenie do sterowania odtwarzaczem przy uruchomieniu audio w trybie sterowania bez monitora 
+
+nowe komendy: 
+- aby dodać do ulubionych aktualne audio: "Dodaj do ulubionych", "Lubię to"
+- aby sprawdzić 5 ostatnich zakładek: "Jakie mam zakładki", "Jakie są zakładki"
+- aby odtworzać ostatnią zakładkę: "Włącz ostatnią zakładkę", "Włącz zakładkę", "Ostatnia zakładka"
+
+
+Wersja systemu 0.78.8 z dnia 29 września 2018 roku, w tej wersji dodano:
+- automatyczne czyszczenie logów systemu 
+
+Wersja systemu 0.78.6 z dnia 25 września 2018 roku, w tej wersji dodano:
+- pełne wsparcie (wykrywanie i automatyczne dodawanie do systemu) dla nowych przełączników dotykowych (pojedynczych, podwójnych i potrójnych)
+- przejście do ulubionych i ostatnio odtwarzanych audio za pomocą przycików pilota (przyciski po prawej stronie na dole)
+- poprawniejsze czytanie godziny i pogody
+
+Wersja systemu 0.78.4 z dnia 22 września 2018 roku, w tej wersji dodano:
+- zwiększenie maksymalnej ilość wyników wyszukiwania na YouTube z 10 do 50
+- rozwinięcie funkcjonalności zakładek (funkcjonalność w wersji rozwojowej)
+- najnowszy Home Assistant
+
+Wersja systemu 0.77.8 z dnia 18 września 2018 roku, w tej wersji dodano:
+- dokładniejsza informacja o pogodzie (dane z serwisu Yahoo!, wersja testowa)
+- informacja o aktualnej pozycji odtwarzanego audio w aplikacji
+- zakładki i ulubione (funkcjonalność w wersji rozwojowej)
+- poprawki i aktualizacja odtwarzacza YouTube
+
+Wersja systemu 0.77.6 z dnia 6 września 2018 roku, w tej wersji dodano:
+- poprawione wykrywanie czujników i dodawanie do grupy "Wszystkie czujniki"
+- poprawione pobieranie unikalnych tytułów artykułów/wiadomości z serwisów
+- poprawione kodowanie nazw piosenek z youtube (na przykładzie: rozowyje vino)
+- Dyski zdalne, czytanie dokumentów z Google Drive (te typy dokumentów które da się skonwertować do txt)
+- najnowszy home assistant wymagający logowania do aplikacji (na lokalnej sieci wykonujemy autologowanie do api dlatego nie jest konieczne logowanie w przypadku komend głosowych oraz sterowania z pilota)
+- pakiety w repozytorium ais-dom, zbudowane na 4 architektury (aarch64, arm, i686, x86_64)
+- aktualizacja 46 pakietów do najnowszych wersji (w tym python, nodejs, mosquitto i wiele innych kluczowych pakietów systemu Asystent domowy)
+
+Wersja systemu 0.76.7 z dnia 28 sierpnia 2018 roku, w tej wersji dodano:
+- obsługę wentylatora sufitowego Sonoff iFAN2
+- nowa intencja aktywacja sceny, sentencje to: "Scena {nazwa_sceny}"; "Aktywuj [scenę] {nazwa sceny}" 
+(sceny nie można wyłączyć/deaktywować, można ją tylko aktywować)
+
+Wersja systemu 0.76.5 z dnia 24 sierpnia 2018 roku, 
+Uwaga przed aktualizacją do tej wersji należy wykonać komendę w konsoli: 
+apt install libffi-dev openssl-dev (szczegóły w emailu).
+w tej wersji dodano:
+- nową grupę "Wszystkie czujniki"
+- łatwiejsza zmiana nazwy dla urządzeń
+- automatyczne wykrywanie przełączenika POW2 z pomiarem mocy oraz automatyczne dodawanie czujników (moc, napięcie, natężenie, zużycie w czasie)
+- sugerowanie nazwy urządzenia oraz sieci WIFI (podczas dodawania nowych urządzeń)
+- najnowszy home assistant, migracja bazy danych do nowego schematu umożliwiającego logowanie i obsługę wielu urzytkowników/kont (uwaga migracja może potrwać sporo czasu w przypadku większych baz danych na urządzeniu)
+ 
+
+Wersja systemu 0.75.8 z dnia 17 sierpnia 2018 roku, w tej wersji dodano:
+- Dyski zdalne
+
+Wersja systemu 0.75.3 z dnia 9 sierpnia 2018 roku, w tej wersji dodano:
+
+- obsługa pamięci zewnętrznych (sd card i usb)
+- nową wbudowaną intencję "stop", możliwość zatrzymania odtwarzania komendą głosową
+- możliwość definiowania własnych intencji (komend głosowych)
+- najnowszy Home Assistant 
+
+Wersja systemu 0.74.0 z dnia 21 lipca 2018 roku, w tej wersji dodano:
+
+-  przeglądanie lokalnych folderów
+-  poprawne uruchamianie komponentów "Asystenta domowego" w trybie offline, powiadomienie: "Uwaga, sieć jest niedostępna"
+-  tonowe potwierdzanie wyboru opcji z pilota
+-  poprawiono kodowanie wiadomości pobieranych z serwisów RSS
+-  dostosowanie aplikacji do systemu Android TV, etap 1
+
+Wersja systemu 0.73.2 z dnia 10 lipca 2018 roku:
+
+-   dostosowywanie elementów systemu i zapisywanie zmian
+-   sterowanie diodą (zmiana koloru, pulsowanie i inne funkcje)
+
+Wersja systemu 0.72.7 z dnia 2 lipca 2018 roku:
+
+-   sterowanie odtwarzaczem (pauza, graj, poprzedni, następny, przewijanie i przyśpieszanie odtwarzania)
+-   wyświetlanie i czytanie nazw urządzeń wykrytych w sieci
+-   tryb sterowania gestami (wersja eksperymentalna)
+
+Wersja systemu 0.72.0 z dnia 23 czerwca 2018 roku:
+
+-  położenie geograficzne i strefa czasowa są teraz pobierane z konfiguracji (już nie wykrywamy po adresie IP)
+-  poprawiono działanie w trybie bez dostępu do Internetu
+-  w ustawieniach dodano możliwość skanowania Wifi i przełączania się pomiędzy sieciami, pierwsza wersja beta
+-  w ustawieniach dodano wyszukiwanie i dodawanie do systemu nowych urządzeń z aplikacji, pierwsza wersja beta
+-  najnowszy Home Assistant
+
+W wersji systemu 0.71.6 z dnia 14 czerwca 2018 roku, dodano
+
+-  strony pomocy w aplikacji
+-  opis interfejsów systemu AIS dom, 37 serwisów z api wraz z opisem parametrów i przykładowymi wywołaniami
+
+W wersji systemu 0.70.1 z dnia 8 czerwca 2018 roku poprawiono
+
+- aktualizację systemu
+- sterowanie pilotem radiowym
