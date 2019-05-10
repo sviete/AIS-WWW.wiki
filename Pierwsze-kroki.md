@@ -6,7 +6,7 @@ System można używać na kilka sposobów:
 
 - z aplikacji mobilnej dostępnej na platformie Android
 
-- z aplikacji w przeglądarce internetowej, dostępnej lokalnie w Twojej sieci pod adresem http://ais-dom.local:8180
+- z aplikacji w przeglądarce internetowej, dostępnej lokalnie w Twojej sieci pod adresem http://AIS-dom.local:8180
 
 - za pomocą pilota radiowego (więcej o tym na stronie 4. Sterowanie pilotem)
 
