@@ -8,6 +8,7 @@
 - Łatwe dodawanie treści audio do ulubionych, za pomocą komendy "lubię to" lub naciskając przycisk przy odtwarzaczu. Do ulubionych możemy dodać stację radiową, podcast, muzykę z YouTube lub Spotify oraz treści audio z dysków.
 - Ulepszone działanie zakładek. Zakładki do lokalnego audio dodają i aktualizują się automatycznie podczas pauzowania odtwarzania. Zakładki można usuwać zarówno z aplikacji jak i za pomocą pilota.
 - Szybsze uruchamianie audio z YouTube, nowy otwartoźródłowy komponent - AIS media ekstraktor.
+- Uproszczone menu w aplikacji, ulepszenia w menu dostępnego za pomocą pilota radiowego.
 - Automatyczne zwalnianie miejsca na urządzeniu, usuwanie logów i kasowanie historii z lokalnej bazy danych.
 - Najnowszy Home Assistant
 
