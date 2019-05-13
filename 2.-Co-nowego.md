@@ -3,7 +3,7 @@
 - Dodatkowe opcje i informację dotyczące wybranej pozycji systemu dostępne za pomocą pilota
 - Najnowszy Home Assistant
 
-**Wersja systemu 0.92.5 z dnia 11 maja 2019 roku**, w tej wersji dodano:
+**Wersja systemu 0.92.6 z dnia 11 maja 2019 roku**, w tej wersji dodano:
 - Listy w aplikacji. Ulubione, zakładki, artykuły, stacje radiowe, podcasty, wyszukane pozycje z YoutTube i Spotify można teraz w prosty sposób wybierać, wystarczy kliknąć pozycję na liście,
 - Łatwe dodawanie treści audio do ulubionych, za pomocą komendy "lubię to" lub naciskając przycisk przy odtwarzaczu. Do ulubionych możemy dodać stację radiową, podcast, muzykę z YouTube lub Spotify oraz treści audio z dysków.
 - Ulepszone działanie zakładek. Zakładki do lokalnego audio dodają i aktualizują się automatycznie podczas pauzowania odtwarzania. Zakładki można usuwać zarówno z aplikacji jak i za pomocą pilota.
