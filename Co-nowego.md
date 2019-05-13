@@ -1,16 +1,16 @@
-**Nadchodząca wersja systemu 0.93.x z dnia (do uzupełnienia)**, w tej wersji pojawi się:
-- Usuwanie loklanych plików za pomocą pilota
+**Nadchodząca wersja systemu 0.93.x z dnia (do uzupełnienia)**, w tej wersji pojawią się:
 - Dodatkowe opcje i informację dotyczące wybranej pozycji systemu dostępne za pomocą pilota
-- Najnowszy Home Assistant
 
 **Wersja systemu 0.92.6 z dnia 11 maja 2019 roku**, w tej wersji dodano:
 - Listy w aplikacji. Ulubione, zakładki, artykuły, stacje radiowe, podcasty, wyszukane pozycje z YoutTube i Spotify można teraz w prosty sposób wybierać, wystarczy kliknąć pozycję na liście,
 - Łatwe dodawanie treści audio do ulubionych, za pomocą komendy "lubię to" lub naciskając przycisk przy odtwarzaczu. Do ulubionych możemy dodać stację radiową, podcast, muzykę z YouTube lub Spotify oraz treści audio z dysków.
 - Ulepszone działanie zakładek. Zakładki do lokalnego audio dodają i aktualizują się automatycznie podczas pauzowania odtwarzania. Zakładki można usuwać zarówno z aplikacji jak i za pomocą pilota.
-- Szybsze uruchamianie audio z YouTube, nowy otwartoźródłowy komponent - AIS media ekstraktor.
+- Możliwość usuwania plików z dysku wewnętrznego urządzenia za pomocą pilota
 - Uproszczone menu w aplikacji, ulepszenia w menu dostępnego za pomocą pilota radiowego.
+- Szybsze uruchamianie audio z YouTube, nowy otwartoźródłowy komponent - AIS media ekstraktor.
 - Automatyczne zwalnianie miejsca na urządzeniu, usuwanie logów i kasowanie historii z lokalnej bazy danych.
 - Najnowszy Home Assistant
+
 
 **Wersja systemu 0.91.4 z dnia 18 marca 2019 roku**, w tej wersji dodano:
 - infromacje z Wikipedii, komenda "Wikipedia  + fraza do wyszukania", np.: "Wikipedia Wielkanoc"
