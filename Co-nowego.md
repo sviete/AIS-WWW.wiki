@@ -1,5 +1,5 @@
 **Nadchodząca wersja systemu 0.93.x z dnia (do uzupełnienia)**, w tej wersji pojawią się:
-- Dodatkowe opcje i informację dotyczące wybranej pozycji systemu dostępne za pomocą pilota
+- Dodatkowe opcje i informację dotyczące wybranej pozycji dostępne za pomocą pilota
 
 **Wersja systemu 0.92.6 z dnia 11 maja 2019 roku**, w tej wersji dodano:
 - Listy w aplikacji. Ulubione, zakładki, artykuły, stacje radiowe, podcasty, wyszukane pozycje z YoutTube i Spotify można teraz w prosty sposób wybierać, wystarczy kliknąć pozycję na liście,
