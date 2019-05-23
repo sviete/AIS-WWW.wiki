@@ -1,10 +1,10 @@
-**Nadchodząca wersja systemu 0.93.x z dnia (do uzupełnienia)**, w tej wersji pojawią się:
-- Dodatkowe opcje i informację dotyczące wybranej pozycji dostępne za pomocą pilota
+**Nadchodząca wersja systemu 0.93.x z dnia (do uzupełnienia), w tej wersji pojawią się:
+- Dodatkowe opcje i informacje dotyczące wybranej pozycji dostępne za pomocą pilota
 - Odtwarzanie albumów, kanałów artystów i playlist ze Spotify
 - Monitorowanie prędkości połączenia WiFi
 - Nowa opcja w aplikacji na bramce umożliwiająca wykonania pełnego resetu Asystenta domowego do domyślnej aktualnej wersji
-- Na dotykowych ekrana dodano możliwość nawigacji pomiędzy kartami w aplikacji za pomocą przeciągania(swipe)
-- Odpowiedzi głosowe w przeglądarce
+- Na dotykowych ekranach dodano możliwość nawigacji pomiędzy kartami w aplikacji za pomocą przeciągania(swipe)
+- Odpowiedzi głosowe w przeglądarce (w przeglądarkach obsługujących syntezę mowy)
 - Nowe, uproszczone menu w aplikacji mobilnej(kliencie) i aplikacji na bramce(serwerze)
 
 **Wersja systemu 0.92.6 z dnia 11 maja 2019 roku**, w tej wersji dodano:
