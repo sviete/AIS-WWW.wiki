@@ -1,4 +1,4 @@
-**Nadchodząca wersja systemu 0.93.x z dnia (do uzupełnienia), w tej wersji pojawią się:
+## Nadchodząca wersja systemu 0.93.x z dnia (do uzupełnienia), w tej wersji pojawią się:
 - Dodatkowe opcje i informacje dotyczące wybranej pozycji dostępne za pomocą pilota
 - Odtwarzanie albumów, kanałów artystów i playlist ze Spotify
 - Monitorowanie prędkości połączenia WiFi
