@@ -5,6 +5,7 @@
 - Nowa opcja w aplikacji na bramce umożliwiająca wykonania pełnego resetu Asystenta domowego do domyślnej aktualnej wersji
 - Na dotykowych ekrana dodano możliwość nawigacji pomiędzy kartami w aplikacji za pomocą przeciągania(swipe)
 - Odpowiedzi głosowe w przeglądarce
+- Nowe, uproszczone menu w aplikacji mobilnej(kliencie) i aplikacji na bramce(serwerze)
 
 **Wersja systemu 0.92.6 z dnia 11 maja 2019 roku**, w tej wersji dodano:
 - Listy w aplikacji. Ulubione, zakładki, artykuły, stacje radiowe, podcasty, wyszukane pozycje z YoutTube i Spotify można teraz w prosty sposób wybierać, wystarczy kliknąć pozycję na liście,
