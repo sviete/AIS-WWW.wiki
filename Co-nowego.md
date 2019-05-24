@@ -6,7 +6,7 @@
 - Nowa opcja w aplikacji na bramce umożliwiająca wykonania pełnego resetu Asystenta domowego do domyślnej aktualnej wersji
 - Na dotykowych ekranach dodano możliwość nawigacji pomiędzy kartami w aplikacji za pomocą przeciągania(swipe)
 - Odpowiedzi głosowe w przeglądarce (w przeglądarkach obsługujących syntezę mowy)
-- Odpowiedzi głosowe w aplikacji kliencie (aplikacji mobilnej)
+- Odpowiedzi głosowe w aplikacji kliencie (w aplikacji mobilnej)
 - Nowe, uproszczone menu w aplikacji mobilnej(kliencie) i aplikacji na bramce(serwerze)
 
 **Wersja systemu 0.92.6 z dnia 11 maja 2019 roku**, w tej wersji dodano:
