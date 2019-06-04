@@ -1,5 +1,4 @@
-**Wersja systemu 0.93.6 z dnia 04 czerwca 2019 roku, w tej wersji dodano:
-
+**Wersja systemu 0.93.6 z dnia 04 czerwca 2019 roku**, w tej wersji dodano:
 - Dodatkowe opcje i informacje dotyczące wybranej pozycji dostępne za pomocą pilota
 - Odtwarzanie albumów, kanałów artystów i playlist ze Spotify
 - Możliwość wyłączenia/włączenia odtwarzania losowego - przydatne szczególnie ze Spotify 
