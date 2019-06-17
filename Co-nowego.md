@@ -1,6 +1,7 @@
 **W nadchodzącej wersji systemu 0.94** z dnia (do uzupełnienia) pojawi się:
 - Możliwość wybrania strefy czasowej i zaznaczenia lokalizacji na mapie w aplikacji. Pierwsza wersja systemu który po uruchomieniu nie wymaga już konfiguracji w plikach.
 - Możliwość dodania dwóch nowych typów dysków zdalnych: FTP i HTTP 
+- Wskaźniki postępu odtwarzania audio, np 5 min 15 sekund
 
 **Wersja systemu 0.93.6 z dnia 04 czerwca 2019 roku**, w tej wersji dodano:
 - Dodatkowe opcje i informacje dotyczące wybranej pozycji dostępne za pomocą pilota
