@@ -5,6 +5,7 @@
 - Dostęp do darmowej biblioteki audiobooków. (nota prawna - utwory w bibliotece nie są objęte majątkowym prawem autorskim i znajdują się w domenie publicznej, co oznacza że możemy je swobodnie publikować i rozpowszechniać)
 - Możliwość połączenia bramki do ukrytej sieci WiFi za pomocą konfiguratora
 - Uproszczony konfigurator integracji ze Spotify - łatwiejsze wykonywanie zewnętrznych kroków integracji
+- Poprawione działanie komend z mikrofonu w przeglądarce po https
 
 **Wersja systemu 0.93.6 z dnia 04 czerwca 2019 roku**, w tej wersji dodano:
 - Dodatkowe opcje i informacje dotyczące wybranej pozycji dostępne za pomocą pilota
