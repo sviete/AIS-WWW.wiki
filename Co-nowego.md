@@ -6,6 +6,7 @@
 - Możliwość połączenia bramki do ukrytej sieci WiFi za pomocą konfiguratora
 - Uproszczony konfigurator integracji ze Spotify - łatwiejsze wykonywanie zewnętrznych kroków integracji
 - Poprawione działanie komend z mikrofonu w przeglądarce po https
+- Możliwość dodawania urządzeń WiFi gdy bramka ma połączenie Ethernet
 
 **Wersja systemu 0.93.6 z dnia 04 czerwca 2019 roku**, w tej wersji dodano:
 - Dodatkowe opcje i informacje dotyczące wybranej pozycji dostępne za pomocą pilota
