@@ -1,12 +1,14 @@
-**W nadchodzącej wersji systemu 0.94** z dnia (do uzupełnienia) pojawi się:
+**Wersja systemu 0.94.6 z dnia 27 czerwca 2019 roku**, w tej wersji dodano:
+- Dostęp do darmowej biblioteki audiobooków. Cała kolekcja wolnych lektur (nota prawna - utwory w bibliotece nie są objęte majątkowym prawem autorskim i znajdują się w domenie publicznej, co oznacza że możemy je swobodnie publikować i rozpowszechniać).
 - Możliwość wybrania strefy czasowej i zaznaczenia lokalizacji na mapie w aplikacji. Pierwsza wersja systemu który po uruchomieniu nie wymaga już konfiguracji w plikach.
-- Wskaźniki postępu odtwarzania audio, np 5 min 15 sekund
-- Łatwiejsze wybieranie typów treści audio w aplikacji - zastąpienie kontrolki listy wyboru regionem z klikalnymi linkami
-- Dostęp do darmowej biblioteki audiobooków. (nota prawna - utwory w bibliotece nie są objęte majątkowym prawem autorskim i znajdują się w domenie publicznej, co oznacza że możemy je swobodnie publikować i rozpowszechniać)
-- Możliwość połączenia bramki do ukrytej sieci WiFi za pomocą konfiguratora
-- Uproszczony konfigurator integracji ze Spotify - łatwiejsze wykonywanie zewnętrznych kroków integracji
-- Poprawione działanie komend z mikrofonu w przeglądarce po https
-- Możliwość dodawania urządzeń WiFi gdy bramka ma połączenie Ethernet
+- Wskaźniki postępu odtwarzania audio, np 5 min 15 sekund.
+- Łatwiejsze wybieranie typów treści audio w aplikacji - zastąpienie kontrolki listy wyboru regionem z klikalnymi linkami.
+- Możliwość podłączenia bramki do ukrytej sieci WiFi za pomocą konfiguratora.
+- Uproszczony konfigurator integracji ze Spotify - łatwiejsze wykonywanie zewnętrznych kroków integracji.
+- Poprawione działanie komend z mikrofonu w przeglądarce po https.
+- Możliwość dodawania urządzeń WiFi gdy bramka ma połączenie Ethernet.
+- Możliwość wyłączenia powiadomień dźwiękowych (beep) generowanych po naciśnięciu przycisku na pilocie gdy bramka działa w trybie sterowania bez monitora. Ta opcja dostępna w ustawieniach aplikacji na bramce.
+- Przyspieszenie i optymalizacja działania aplikacji na telefonie - aplikacja na telefonie ma tylko aktywność z mikrofonem która nie wymaga już działającego serwisu do komunikacji z bramką.
 
 **Wersja systemu 0.93.6 z dnia 04 czerwca 2019 roku**, w tej wersji dodano:
 - Dodatkowe opcje i informacje dotyczące wybranej pozycji dostępne za pomocą pilota
