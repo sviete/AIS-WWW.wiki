@@ -1,3 +1,6 @@
+**W nadchodzącej wersji systemu 0.95 z dnia (do uzupełnienia)**, pojawi się:
+- muzyka into podczas uruchomienia urządzenia
+
 **Wersja systemu 0.94.6 z dnia 27 czerwca 2019 roku**, w tej wersji dodano:
 - Dostęp do darmowej biblioteki audiobooków. Cała kolekcja wolnych lektur (nota prawna - utwory w bibliotece nie są objęte majątkowym prawem autorskim i znajdują się w domenie publicznej, co oznacza że możemy je swobodnie publikować i rozpowszechniać).
 - Możliwość wybrania strefy czasowej i zaznaczenia lokalizacji na mapie w aplikacji. Pierwsza wersja systemu który po uruchomieniu nie wymaga już konfiguracji w plikach.
