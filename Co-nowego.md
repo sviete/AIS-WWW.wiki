@@ -1,5 +1,6 @@
 **W nadchodzącej wersji systemu 0.95 z dnia (do uzupełnienia)**, pojawi się:
 - muzyka into podczas uruchomienia urządzenia
+- optymalizacja w trzech głównych aktywnościach aplikacji. Poprawki wydajnościowe w kodzie do pokazywania postępu rozpoznawania mowy (RecognitionProgressView)
 
 **Wersja systemu 0.94.6 z dnia 27 czerwca 2019 roku**, w tej wersji dodano:
 - Dostęp do darmowej biblioteki audiobooków. Cała kolekcja wolnych lektur (nota prawna - utwory w bibliotece nie są objęte majątkowym prawem autorskim i znajdują się w domenie publicznej, co oznacza że możemy je swobodnie publikować i rozpowszechniać).
