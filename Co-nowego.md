@@ -2,6 +2,7 @@
 - muzyka into podczas uruchomienia urządzenia i komunikat głosowy informujący o uruchamianiu systemu
 - optymalizacja w trzech głównych aktywnościach aplikacji. Poprawki wydajnościowe w kodzie do pokazywania postępu rozpoznawania mowy (RecognitionProgressView)
 - wyświetlanie aktualnej daty i czasu na ekranie w aplikacji (pod informacją o aktualnym adresie bramki i połączeniu) 
+- wykrywanie obecności z pokazywaniem na mapie i możliwością użycia w automatyzacji (przykładowe przypadku użycia: otwórz bramę i włącz na 15 minut oświetlenie wjazdu, jeżeli jest noc i moje auto pojawia się w strefie przed bramą wjazdowa lub wyślij mi powiadomienie, gdy moje dziecko wejdzie do szkoły czy włącz klimatyzację, kiedy wychodzę z pracy)
 
 **Wersja systemu 0.94.6 z dnia 27 czerwca 2019 roku**, w tej wersji dodano:
 - Dostęp do darmowej biblioteki audiobooków. Cała kolekcja wolnych lektur (nota prawna - utwory w bibliotece nie są objęte majątkowym prawem autorskim i znajdują się w domenie publicznej, co oznacza że możemy je swobodnie publikować i rozpowszechniać).
