@@ -3,7 +3,9 @@
 - optymalizacja w trzech głównych aktywnościach aplikacji. Poprawki wydajnościowe w kodzie do pokazywania postępu rozpoznawania mowy (RecognitionProgressView)
 - wyświetlanie aktualnej daty i czasu na ekranie w aplikacji (pod informacją o aktualnym adresie bramki i połączeniu) 
 - wykrywanie obecności z pokazywaniem na mapie i możliwością użycia w automatyzacji (przykładowe przypadku użycia: otwórz bramę i włącz na 15 minut oświetlenie wjazdu, jeżeli jest noc i moje auto pojawia się w strefie przed bramą wjazdowa lub wyślij mi powiadomienie, gdy moje dziecko wejdzie do szkoły czy włącz klimatyzację, kiedy wychodzę z pracy)
-- informacja o całkowitej liczbie wyników dla zapytania/wyszukiwania na YouTube (ograniczone do 1 000 000 - maksymalny limit na YouTube). Stronicowanie wyników - domyślnie 50 na stronę (maksymalny liczba wyników zwracanych na stronę dla YouTube), możliwość nawigowania po stronach wyszukania - przechodzenie pilotem i/lub w aplikacji do poprzedniej i kolejnej strony
+- informacja o całkowitej liczbie wyników dla zapytania/wyszukiwania na YouTube (ograniczone do 1 000 000 - maksymalny limit na YouTube). Stronicowanie wyników - 10 na stronę, możliwość nawigowania po stronach wyszukania - przechodzenie pilotem i/lub w aplikacji do poprzedniej i kolejnej strony
+- literowanie identyfikatora urządzenia
+- poprawione skanowanie sieci w poszukiwaniu urządzeń. Rozpoznawanie urządzeń po adresie MAC
 
 **Wersja systemu 0.94.6 z dnia 27 czerwca 2019 roku**, w tej wersji dodano:
 - Dostęp do darmowej biblioteki audiobooków. Cała kolekcja wolnych lektur (nota prawna - utwory w bibliotece nie są objęte majątkowym prawem autorskim i znajdują się w domenie publicznej, co oznacza że możemy je swobodnie publikować i rozpowszechniać).
