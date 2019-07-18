@@ -1,11 +1,40 @@
-**W nadchodzącej wersji systemu 0.95 z dnia (do uzupełnienia)**, pojawi się:
-- muzyka into podczas uruchomienia urządzenia i komunikat głosowy informujący o uruchamianiu systemu
-- optymalizacja w trzech głównych aktywnościach aplikacji. Poprawki wydajnościowe w kodzie do pokazywania postępu rozpoznawania mowy (RecognitionProgressView)
-- wyświetlanie aktualnej daty i czasu na ekranie w aplikacji (pod informacją o aktualnym adresie bramki i połączeniu) 
-- wykrywanie obecności z pokazywaniem na mapie i możliwością użycia w automatyzacji (przykładowe przypadku użycia: otwórz bramę i włącz na 15 minut oświetlenie wjazdu, jeżeli jest noc i moje auto pojawia się w strefie przed bramą wjazdowa lub wyślij mi powiadomienie, gdy moje dziecko wejdzie do szkoły czy włącz klimatyzację, kiedy wychodzę z pracy)
-- informacja o całkowitej liczbie wyników dla zapytania/wyszukiwania na YouTube (ograniczone do 1 000 000 - maksymalny limit na YouTube). Stronicowanie wyników - 10 na stronę, możliwość nawigowania po stronach wyszukania - przechodzenie pilotem i/lub w aplikacji do poprzedniej i kolejnej strony
-- literowanie identyfikatora urządzenia
-- poprawione skanowanie sieci w poszukiwaniu urządzeń. Rozpoznawanie urządzeń po adresie MAC
+**W nadchodzącej wersji systemu 0.96 z dnia (do uzupełnienia)**, pojawi się:
+
+- Najnowszy Home Assistant 0.96
+
+
+**Wersja systemu 0.95.7 z dnia 18 lipca 2019 roku**, w tej wersji dodano:
+
+- Wykrywanie obecności 
+
+Ta funkcjonalność ma na celu ustalenie, czy i kto jest w domu (lub innej zdefiniowanej strefie), co jest bardzo cennym źródłem automatyzacji. Wiedza o tym, kto jest w domu lub gdzie jest, pozwala nam na całą gamę opcji automatyzacji, przykładowe użycie:
+Wyślij mi powiadomienie, gdy moje dziecko dotrze do szkoły;
+Włącz klimatyzację w domu, kiedy wychodzę z pracy;
+Otwórz bramę i włącz na 30 minut oświetlenie zewnętrzne, jeżeli jest noc i moje auto pojawia się w strefie przed bramą wjazdową.
+
+- Przewodnik podstaw automatyzacji
+
+Asystent domowy oferuje szeroki zakres konfiguracji automatyzacji. Zanim zaczniesz tworzyć własne przydatne automatyzacje w swoim domu, ważne jest, aby zrozumieć podstawy. W przewodniku postaramy się poprowadzić Cię "krok po kroku" przez podstawowe możliwości i opcje podczas tworzenia prostej reguły automatyzacji, która włącza oświetlenie, gdy zachodzi słońce. Zapraszamy do zapoznania się z przewodnikiem i automatyzowania!
+
+- Optymalizacja kodu
+
+Wprowadziliśmy optymalizacje w kodzie, dotyczy to aktywności pokazującej postęp rozpoznawania mowy (RecognitionProgressView). Po tej optymalizacji odnotowaliśmy spory spadek obciążenia procesora na urządzeniu oraz związany z tym spadek temperatury procesora - dokładnie widać to na poniższym wykresie. W nowym dziale FAQ opisaliśmy jak dodać nowy czujnik do systemu właśnie na przykładzie czujnika temperatury CPU Zaawansowana konfiguracja Asystenta domowego - Przykładowy czujnik
+
+- Ekran podczas sterowania pilotem
+
+Podczas gdy sterujemy pilotem (bez aplikacji), na urządzeniu wyświetlamy ekran pokazujący postępy rozpoznawania komendy głosowej (co zrozumiał asystent) oraz to co asystent zrobił/odpowiedział. Ekran ten jest widoczny gdy podłączysz bramkę do monitora lub TV za pomocą HDMI i sterujesz pilotem. Na tym ekranie pokazujemy aktualny adres aplikacji na bramce oraz typ połączenia jaki aktualnie ma bramka (WiFi lub Ethernet). Od wersji 0.95 na tym ekranie wyświetlamy też aktualną datę i godzinę.
+
+- Literowanie
+
+Chcemy, żeby nasz produkt był łatwy w obsłudze również dla osób mających problemy ze wzrokiem oraz dla osób starszych. Kolejnym udogodnieniem w tym temacie jest funkcjonalność literowania, np. asystentka może przeliterować unikalny identyfikatora urządzenia. Ta opcja dostępna jest z pilota - po wybraniu pozycji identyfikatora urządzenia możemy wcisnąć przycisk "OK" by przeliterować nasz identyfikator. Możemy też kazać przeliterować asystentce status dowolnego elementu systemu wystarczy powiedzieć "Przeliteruj " i dodać nazwę elementu, np. "Przeliteruj unikalny identyfikator bramki"
+W dokumentacji opisane są wszystkie wbudowane komendy które rozumie Asystent domowy
+
+- Pozostałe istotne zmiany
+
+Muzyka into podczas uruchomienia urządzenia i komunikat głosowy informujący o uruchamianiu systemu.
+Stronicowanie wynkików wyszukiwania z YouTube. Informacja o całkowitej liczbie wyników dla zapytania/wyszukiwania na YouTube (ograniczone do 1 000 000 - maksymalny limit na YouTube). Stronicowanie wyników - 10 na stronę, możliwość nawigowania po stronach wyszukania - przechodzenie pilotem i/lub w aplikacji do poprzedniej i kolejnej strony.
+Poprawione skanowanie sieci w poszukiwaniu urządzeń. Rozpoznawanie urządzeń po adresie MAC.
+Najnowszy Home Assistant 0.95
 
 **Wersja systemu 0.94.6 z dnia 27 czerwca 2019 roku**, w tej wersji dodano:
 - Dostęp do darmowej biblioteki audiobooków. Cała kolekcja wolnych lektur (nota prawna - utwory w bibliotece nie są objęte majątkowym prawem autorskim i znajdują się w domenie publicznej, co oznacza że możemy je swobodnie publikować i rozpowszechniać).
