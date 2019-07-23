@@ -1,6 +1,7 @@
 **W nadchodzącej wersji systemu 0.96 z dnia (do uzupełnienia)**, pojawi się:
-
-- Najnowszy Home Assistant 0.96
+- Tryb zaawansowany dostępny tylko dla administratorów
+W ramach prac nad wersją 1.0 upraszczamy domyślny interfejs użytkownika aplikacji Asystent domowy. Od wersji 0.96 ukrywamy zaawansowane opcje konfiguracji oraz konsolę dla końcowych użytkowników, tryb zaawansowany oraz konsola dostępne są tylko dla administratorów.
+- Najnowszy Home Assistant
 
 
 **Wersja systemu 0.95.7 z dnia 18 lipca 2019 roku**, w tej wersji dodano:
