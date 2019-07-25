@@ -1,6 +1,7 @@
 **W nadchodzącej wersji systemu 0.96 z dnia (do uzupełnienia)**, pojawi się:
 - Tryb zaawansowany dostępny tylko dla administratorów
 W ramach prac nad wersją 1.0 upraszczamy domyślny interfejs użytkownika aplikacji Asystent domowy. Od wersji 0.96 ukrywamy zaawansowane opcje konfiguracji oraz konsolę dla końcowych użytkowników, tryb zaawansowany oraz konsola dostępne są tylko dla administratorów.
+- Status osób oraz automatyzacje dostępne z pilota
 - Najnowszy Home Assistant
 
 
