@@ -5,6 +5,7 @@ W ramach prac nad wersją 1.0 upraszczamy domyślny interfejs użytkownika aplik
 - Automatyzacje dostępne do uruchomienia z pilota i za pomocą komedy głosowej "Uruchom + nazwa automatyzacji"
 - Wersja aplikacji klienta dostosowana do działania na systemie Wear OS
 - Ulepszony tryb parowania na urządzeniu, żeby wprowadzić urządzenie w tryb parowania, wystarczy nacisnąć szybko od 3 do 7 razy przycisk na urządzeniu (wcześniej było trzeba nacisnąć dokładnie 4 razy) lub go przytrzymać przez 4 sekundy. Tryb parowania dostępny będzie przez 4 minuty (wcześniej był 3 minuty).
+- Wyszukiwanie integracji w aplikacji. Coraz więcej urządzeń i usług można dodawać za pomocą kreatorów w aplikacji, wybranie integracji do dodania ułatwia nowe pole wyszukiwania. 
 - Najnowszy Home Assistant
 
 
