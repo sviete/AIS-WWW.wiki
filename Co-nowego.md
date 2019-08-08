@@ -6,6 +6,7 @@ W ramach prac nad wersją 1.0 upraszczamy domyślny interfejs użytkownika aplik
 - Wersja aplikacji klienta dostosowana do działania na systemie Wear OS
 - Ulepszony tryb parowania na urządzeniu. Żeby wprowadzić urządzenie w tryb parowania, wystarczy nacisnąć szybko od 3 do 7 razy przycisk na urządzeniu (wcześniej było trzeba nacisnąć dokładnie 4 razy) lub go przytrzymać przez 4 sekundy. Tryb parowania dostępny będzie przez 4 minuty (wcześniej był 3 minuty). Uruchamianie menedżera WiFi (AP na urządzeniu i serwer z aplikacją do ustawiania parametrów WiFi)  na kanale 1 (wcześniej był to kanał 13). 
 - Wyszukiwanie integracji w aplikacji. Coraz więcej urządzeń i usług można dodawać za pomocą kreatorów w aplikacji, wybranie integracji do dodania ułatwia nowe pole wyszukiwania. 
+- Zapamiętywanie wyboru głosu asystenta, możliwość niezależnego wyboru głosu na bramce (głośniku) i w mobilnej aplikacji kliencie
 - Najnowszy Home Assistant
 
 
