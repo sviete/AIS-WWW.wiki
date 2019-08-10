@@ -1,5 +1,6 @@
 **W nadchodzącej wersji systemu 0.97 z dnia (do uzupełnienia)**, pojawi się:
 - Poprawki dostępność aplikacji webowej dla użytkowników niedowidzących.
+- Możliwość włączenia dzwięku mono (połączenie kanałów podczas odtwarzania audio). 
 - Najnowszy Home Assistant
 
 **Wersja systemu 0.96.10 z dnia 8 sierpnia 2019 roku**, w tej wersji dodano:
