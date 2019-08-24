@@ -3,6 +3,7 @@
 - Możliwość włączenia dzwięku mono (połączenie kanałów podczas odtwarzania audio). 
 - Poprawione działanie mikrofonu. W przypadku zablokowania mikrofonu dodaliśmy automatyczny reset urządzenia USB, bez fizycznego rozłączania / podłączania.
 - Pokazywanie mikrofonu w przeglądarce tylko gdy przeglądarka wspiera głosowe wprowadzanie(webkitSpeechRecognition) i gdy połączenie jest szyfrowane
+- Ustawienia bramki jako osobna pozycja w konfiguracji
 - Najnowszy Home Assistant
 
 **Wersja systemu 0.96.10 z dnia 8 sierpnia 2019 roku**, w tej wersji dodano:
