@@ -1,14 +1,14 @@
 **W nadchodzącej wersji systemu 0.97 z dnia (do uzupełnienia)**, pojawi się:
 - Poprawki dostępność aplikacji webowej dla użytkowników niedowidzących.
-- Możliwość włączenia dzwięku mono (połączenie kanałów podczas odtwarzania audio). 
+- Możliwość włączenia dźwięku mono (połączenie kanałów podczas odtwarzania audio). 
 - Poprawione działanie mikrofonu. W przypadku zablokowania mikrofonu dodaliśmy automatyczny reset urządzenia USB, bez fizycznego rozłączania / podłączania.
-- Pokazywanie mikrofonu w przeglądarce tylko gdy przeglądarka wspiera głosowe wprowadzanie(webkitSpeechRecognition) i gdy połączenie jest szyfrowane
-- Ustawienia bramki jako osobna pozycja w konfiguracji.
-- Linki i status serwisów na bramce jako nowa opcja menu w palikacji "Przydatne linki".
+- Pokazywanie mikrofonu w przeglądarce, tylko gdy przeglądarka wspiera głosowe wprowadzanie (webkitSpeechRecognition) i gdy połączenie jest szyfrowane.
+- Ustawienia bramki jako osobna pozycja w konfiguracji "Zarządzaj swoją bramką IoT i Audio".
+- Linki i status serwisów na bramce jako nowa opcja menu w aplikacji "Przydatne linki".
 - Dokumentacja jako nowa opcja menu w aplikacji.
 - Obsługa wywołań zwrotnych HTTP do powiadamiania asystenta o zdarzeniach z zewnątrz. Wszystko, co jest skonfigurowane do uruchamiania przez wywołanie zwrotne, ma publicznie dostępny unikalny adres URL, aby umożliwić wysyłanie danych do Asystenta domowego z dowolnego miejsca.
 - Powiadomienia w aplikacji o nowej wersji.
-- Możliwość połączenia się z WiFi przy piewszym uruchomieniu w 2 kroku kreatora (po założeniu konta, przed wykryciem lokalizacji domu).
+- Możliwość połączenia się z WiFi przy pierwszym uruchomieniu w 2 kroku kreatora (po założeniu konta, przed wykryciem lokalizacji domu).
 - Możliwość uwierzytelniania za pomocą hasła przy połączeniu ssh.
 - Najnowszy Home Assistant
 
