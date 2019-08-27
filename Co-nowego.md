@@ -10,7 +10,8 @@
 - Powiadomienia w aplikacji o nowej wersji.
 - Możliwość połączenia się z WiFi przy pierwszym uruchomieniu w 2 kroku kreatora (po założeniu konta, przed wykryciem lokalizacji domu).
 - Możliwość uwierzytelniania za pomocą hasła przy połączeniu ssh.
-- Najnowszy Home Assistant
+- Nowe repozytorium pakietów binarnych (nie instalujemy już binarek z Github). Wszystkie pakiety są zaktualizowane do najnowszych wersji i w ramach optymalizacji skompilowane dla minimalnego Android API 24 (wcześniej wspieraliśmy API 21 dostępne na Android 5).
+- Najnowszy Home Assistant.
 
 **Wersja systemu 0.96.10 z dnia 8 sierpnia 2019 roku**, w tej wersji dodano:
 - Tryb zaawansowany dostępny tylko dla administratorów
