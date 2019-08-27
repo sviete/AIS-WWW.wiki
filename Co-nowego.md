@@ -3,8 +3,11 @@
 - Możliwość włączenia dzwięku mono (połączenie kanałów podczas odtwarzania audio). 
 - Poprawione działanie mikrofonu. W przypadku zablokowania mikrofonu dodaliśmy automatyczny reset urządzenia USB, bez fizycznego rozłączania / podłączania.
 - Pokazywanie mikrofonu w przeglądarce tylko gdy przeglądarka wspiera głosowe wprowadzanie(webkitSpeechRecognition) i gdy połączenie jest szyfrowane
-- Ustawienia bramki jako osobna pozycja w konfiguracji
+- Ustawienia bramki jako osobna pozycja w konfiguracji.
+- Linki i status serwisów na bramce jako nowa opcja menu w palikacji "Przydatne linki".
+- Dokumentacja jako nowa opcja menu w aplikacji.
 - Obsługa wywołań zwrotnych HTTP do powiadamiania asystenta o zdarzeniach z zewnątrz. Wszystko, co jest skonfigurowane do uruchamiania przez wywołanie zwrotne, ma publicznie dostępny unikalny adres URL, aby umożliwić wysyłanie danych do Asystenta domowego z dowolnego miejsca.
+- Powiadomienia w aplikacji o nowej wersji.
 - Najnowszy Home Assistant
 
 **Wersja systemu 0.96.10 z dnia 8 sierpnia 2019 roku**, w tej wersji dodano:
