@@ -1,5 +1,6 @@
 **W nadchodzącej wersji systemu 0.98 z dnia (do uzupełnienia)**, pojawi się:
-- blokowanie "odpinania mikrofonu" (latający mikrofon nad innymi aplikacjami) w przypadku działania na bramce
+- Blokowanie możliwości "odpinania mikrofonu" (latający mikrofon nad innymi aplikacjami) w przypadku działania na bramce
+- Cisza nocna, nie powiadamiamy o nowej wersji w nocy
 - Najnowszy Home Assistant.
 
 
