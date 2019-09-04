@@ -1,4 +1,9 @@
-**W nadchodzącej wersji systemu 0.97 z dnia (do uzupełnienia)**, pojawi się:
+**W nadchodzącej wersji systemu 0.98 z dnia (do uzupełnienia)**, pojawi się:
+- blokowanie "odpinania mikrofonu" (latający mikrofon nad innymi aplikacjami) w przypadku działania na bramce
+- Najnowszy Home Assistant.
+
+
+**Wersja systemu 0.97 z dnia 29 sierpnia 2019**, w tej wersji dodano:
 - Poprawki dostępność aplikacji webowej dla użytkowników niedowidzących.
 - Możliwość włączenia dźwięku mono (połączenie kanałów podczas odtwarzania audio). 
 - Poprawione działanie mikrofonu. W przypadku zablokowania mikrofonu dodaliśmy automatyczny reset urządzenia USB, bez fizycznego rozłączania / podłączania.
