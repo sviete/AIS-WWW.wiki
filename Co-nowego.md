@@ -2,6 +2,7 @@
 - Blokowanie możliwości "odpinania mikrofonu" (latający mikrofon nad innymi aplikacjami) w przypadku działania na bramce
 - Cisza nocna, nie powiadamiamy o nowej wersji w nocy
 - Przy aktualizacjach nie nadpisujemy już lokalnych ustawień w interfejsie aplikacji 
+- Automatycznie na starcie wyłączamy możliwość sterowania urządzeniem przez HDMI CEC ponieważ niektóre monitory/telewizory mogą w ten sposób usypiać bramkę
 - Najnowszy Home Assistant.
 
 
