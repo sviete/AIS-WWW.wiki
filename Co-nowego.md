@@ -4,6 +4,8 @@
 - Przy aktualizacjach nie nadpisujemy już lokalnych ustawień w interfejsie aplikacji 
 - Automatycznie na starcie wyłączamy możliwość sterowania urządzeniem przez HDMI CEC ponieważ niektóre monitory/telewizory mogą w ten sposób usypiać bramkę
 - Integracja z Google Drive została oficjalnie zweryfikowana i zaakceptowana przez Google
+- Ustawienia ekranu dostępne w aplikacji w konfiguracji bamki AIS dom
+- Nowy, ładniejszy wygląd list z pozycjami audio
 - Najnowszy Home Assistant.
 
 
