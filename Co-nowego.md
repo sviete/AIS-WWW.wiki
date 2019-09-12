@@ -1,8 +1,9 @@
 **W nadchodzącej wersji systemu 0.98 z dnia (do uzupełnienia)**, pojawi się:
 - Blokowanie możliwości "odpinania mikrofonu" (latający mikrofon nad innymi aplikacjami) w przypadku działania na bramce
-- Cisza nocna, nie powiadamiamy o nowej wersji w nocy
 - Przy aktualizacjach nie nadpisujemy już lokalnych ustawień w interfejsie aplikacji 
-- Automatycznie na starcie wyłączamy możliwość sterowania urządzeniem przez HDMI CEC ponieważ niektóre monitory/telewizory mogą w ten sposób usypiać bramkę
+- Cisza nocna, nie powiadamiamy o nowej wersji w nocy
+- Auto-aktualizacja części pakietów (start prac nad cichą nocną automatyczną aktualizacją)
+- Automatycznie na starcie wyłączamy możliwość sterowania urządzeniem przez HDMI CEC ponieważ niektóre monitory/telewizory mogą w ten sposób usypiać/wyłączać bramkę
 - Integracja z Google Drive została oficjalnie zweryfikowana i zaakceptowana przez Google
 - Ustawienia ekranu dostępne w aplikacji w konfiguracji bamki AIS dom
 - Nowy, ładniejszy wygląd list z pozycjami audio
