@@ -7,6 +7,7 @@
 - Integracja z Google Drive została oficjalnie zweryfikowana i zaakceptowana przez Google
 - Ustawienia ekranu dostępne w aplikacji w konfiguracji bamki AIS dom
 - Nowy, ładniejszy wygląd list z pozycjami audio
+- Możliwość usuwania utworów z list odtwarzania (Spotify i YouTube)
 - Najnowszy Home Assistant.
 
 
