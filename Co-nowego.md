@@ -1,11 +1,31 @@
-**W nadchodzącej wersji systemu 0.98 z dnia (do uzupełnienia)**, pojawi się:
-- Blokowanie możliwości "odpinania mikrofonu" (latający mikrofon nad innymi aplikacjami) w przypadku działania na bramce
-- Przy aktualizacjach nie nadpisujemy już lokalnych ustawień w interfejsie aplikacji 
+**Wersja systemu 0.98 z dnia 19 września 2019**, w tej wersji dodano:
+- Tryb nocny
+
+W ustawieniach bramki dodaliśmy możliwość włączenia automatycznego uruchamiania trybu nocnego.
+( z pilota opcja dostępna w ustawieniach głosu asystenta)
+Gdy "uruchamianie trybu nocnego jest włączone" to o wybranej godzinie startu trybu nocnego asystent automatycznie: zredukuje głośność czytanych powiadomień do 20%; zredukuje głośność odtwarzacza audio do 20%; zmieni motyw wyglądu aplikacji na nocny.
+Oczywiście o wybranej godzinie zakończenia trybu nocnego głośność i wygląd zostaną automatycznie przywrócone do wartości przed ciszą nocną.
+
+- Przy aktualizacjach nie nadpisujemy już lokalnych ustawień w interfejsie aplikacji.
+Przez kilka miesięcy intensywnie rozwijaliśmy interfejs w aplikacji i niektóre aktualizacje nadpisywały ustawienia wyglądu zdefiniowane przez użytkownika.
+
+Miło nam Cię poinformować, że od wersji 0.98 nie będziemy już nadpisywali widoków tworzonych przez Ciebie. Będziemy jedynie aktualizować trzy pierwsze widoki (dom, audio i urządzenia). Reszta należy do Ciebie- nadszedł czas, żebyś przejął/przejęła kontrolę nad konfiguracją interfejsu!
+
+W instrukcji wyjaśniamy jak włączyć tryb konfiguracji. W FAQ dodaliśmy przykład, jak dodać własną kartę z wykresem temperatury procesora oraz bardziej zaawansowany tutorial jak dodać Node-RED, w którym pokazujemy, jak zainstalować na bramce Node-RED oraz jak zintegrować go z aplikacją Asystent domowy (dziękujemy Łukaszowi G. za podesłanie pomysłu).
+- Ustawienia ekranu dostępne w aplikacji w konfiguracji bamki AIS dom
+W konfiguracji bamki dodaliśmy możliwość dostosowania obrazu do rozmiaru ekranu. Jeżeli obraz na Twoim monitorze lub telewizorze podłączonym do bramki za pomocą złącza HDMI jest ucięty lub przesunięty, to w tym miejscu możesz dostosować obraz do rozmiaru ekranu.
+
+- Start prac nad autoaktualizacją systemu
+Dodanie cichego trybu nocnego oraz nienadpisywanie interfejsu to pierwszy krok do funkcjonalności automatycznych aktualizacji systemu. Od wersji 1.0 będziemy nadal oczywiście rozwijać funkcjonalność system i aktualizować na bieżąco pakiety, ale planujemy dodać opcjonalną możliwość włączenia automatycznej aktualizacji do najnowszej wersji systemu.
+W bieżącej wersji (0.98.9) dodajemy automatyczną aktualizację pierwszego pakietu youtube-dl.
+
+youtube-dl to program napisany w języku Python, który pozwala na pobieranie treści audio-video z setek darmowych stron dostępnych w Internecie - lista stron wspieranych przez youtube.dl. My obecnie używamy tego programu na bramkach do odtwarzania muzyki z serwisu YouTube.com.
+
+Program jest stosunkowo mały, ale wymaga dość częstej aktualizacji, ponieważ sposób prezentowania treści audio na darmowych stronach bardzo często się zmienia. Z uwagi na częste aktualizacje tego pakietu uznaliśmy, że to najlepszy kandydat na sprawdzenie działania naszego mechanizmu automatycznej aktualizacji. Od wersji 0.98, jeżeli będzie dostępna zweryfikowana przez nas nowa wersja programu youtube-dl to bramka automatycznie ją zainstaluje.
+
 - Cisza nocna, nie powiadamiamy o nowej wersji w nocy
-- Auto-aktualizacja części pakietów (start prac nad cichą nocną automatyczną aktualizacją)
 - Automatycznie na starcie wyłączamy możliwość sterowania urządzeniem przez HDMI CEC ponieważ niektóre monitory/telewizory mogą w ten sposób usypiać/wyłączać bramkę
 - Integracja z Google Drive została oficjalnie zweryfikowana i zaakceptowana przez Google
-- Ustawienia ekranu dostępne w aplikacji w konfiguracji bamki AIS dom
 - Nowy, ładniejszy wygląd list z pozycjami audio
 - Możliwość usuwania utworów z list odtwarzania (Spotify i YouTube)
 - Najnowszy Home Assistant.
