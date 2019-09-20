@@ -1,4 +1,9 @@
+**W nadchodzącej wersji systemu 0.99 z dnia (do ustalenia)**, pojawi się:
+
+- Wyłączanie odbiornika irda na urządzeniu (żeby piloty od innych urządzeń nie wysyłały kodów do bramki)
+
 **Wersja systemu 0.98 z dnia 19 września 2019**, w tej wersji dodano:
+
 - Tryb nocny
 
 W ustawieniach bramki dodaliśmy możliwość włączenia automatycznego uruchamiania trybu nocnego.
