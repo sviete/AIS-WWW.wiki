@@ -1,4 +1,4 @@
-**W nadchodzącej wersji systemu 0.99 z dnia 12 października 2019**, w tej wersji dodano:
+**Wersja systemu 0.99 z dnia 12 października 2019**, w tej wersji dodano:
 - Możliwość włączenia automatycznych aktualizacji. Gdy automatyczne aktualizacje są włączone, to Asystent domowy sam codziennie sprawdzi i zainstaluje dostępne aktualizacje składowych systemu. Jeżeli funkcja automatycznych aktualizacji jest wyłączona to tak jak dotychczas samodzielnie możesz aktualizować system w dogodnym dla Ciebie czasie. 
 - Integracja z SUPLA
 - Integracja z TAURON eLicznik
