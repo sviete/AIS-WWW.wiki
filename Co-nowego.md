@@ -1,3 +1,11 @@
+**Wersja systemu 0.100.4 z dnia 30 października 2019**, w tej wersji dodano:
+- Integrację Asystenta domowego z platformą programistyczną dla Asystenta Google. Integracja działa poprzez oficjalne Google Assistant SDK i pozwala na wysyłanie poleceń i zadawanie pytań do Asystenta Google z poziomu Asystenta domowego. Czyli Asystentka Jolka działa lokalnie i ogarnia rzeczy w Twoim domu, a jeśli chcesz możesz włączyć Assystenta Google i uzyskać na bramce funkcjonalność urządzenie typu Google Home. W przypadku gdy zapytasz o coś lub wyślesz komendę do Asystenta Google to dostaniesz oryginalną odpowiedz audio zwracane przez serwis Google Assistant. Więc możesz rozmawiać z dwoma asystentami na raz.
+- Wszystkie nasze aplikacje Android zostały zmigrowane do SdkVersion 28. Przy okazji odświeżyliśmy wygląd w kilku miejscach w aplikacjach a w dokumentacji dodaliśmy opis aplikacji wraz z linkami do kodu źródłowego w repozytorium.
+- Sebastian poprawił kolory w trybie nocnym.
+- Nasz użytkownik Darek dostarczył nam ciekawy sposób, na definicję własnego interfejsu oraz dodatkowo opisał fajne rozwiązania z kalendarzem. link do opisu w dokumentacji. Dziękujemy i zachęcemy każdego do edycji dokumentacji.
+- Najnowszy (stabilny) Home Assistant 0.100 a w nim jak zwykle sporo nowości w tym możliwość rozpoczęcia definiowania automatyzacji z poziomu urządzenia.
+- Częstym pytaniem które się ostatnio pojawia jest działanie z urządzeniami z oprogramowaniem Tasmota. W FAQ dodaliśmy sekcję Kompatybilność z Tasmota gdzie wyjaśniamy, że na bramce jest broker MQTT dlatego każde urządzenie, które rozumie MQTT może działać z Asystentem domowym. Opisujemy też jak to działa oraz jak to staramy się robić, żeby było najłatwiej jak się da.
+
 **Wersja systemu 0.99 z dnia 12 października 2019**, w tej wersji dodano:
 - Możliwość włączenia automatycznych aktualizacji. Gdy automatyczne aktualizacje są włączone, to Asystent domowy sam codziennie sprawdzi i zainstaluje dostępne aktualizacje składowych systemu. Jeżeli funkcja automatycznych aktualizacji jest wyłączona to tak jak dotychczas samodzielnie możesz aktualizować system w dogodnym dla Ciebie czasie. 
 - Integracja z SUPLA
